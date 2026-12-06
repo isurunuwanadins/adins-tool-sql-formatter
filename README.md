@@ -1,2 +1,7 @@
-# adins-tool-sql-formatter
-SQL Query Formatter &amp; Optimizer (tool) — Managed by Adins CMS Studio
+# SQL Query Formatter & Optimizer
+
+- Type: `tool`
+- Slug: `sql-formatter`
+- Current Version: `v1.0.0`
+
+Managed automatically via Adins CMS Studio.
